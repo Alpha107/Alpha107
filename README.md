@@ -113,15 +113,16 @@ Sensors & Actuators · Motor Drivers · Encoders & IMUs · GSM & RTC Modules · 
 
 | Project | Description | Stack |
 |---|---|---|
-| [Self-Balancing Robot (ESP32)](https://github.com/Alpha107/Self-Balancing-Robot-ESP32-Firmware) | Firmware for an ESP32 two-wheel self-balancing robot, paired with a MATLAB live simulation dashboard | C++, ESP32, MATLAB |
-| [Wall-E Balancing Robot](https://github.com/Alpha107/Wall-E-Inspired-Two-Wheel-Balancing-Robot) | Wall-E inspired two-wheel balancing robot, evolving into a wheel-legged design with CAD and simulation | C++, Arduino, MATLAB |
-| [Smart Medicine Dispenser](https://github.com/Alpha107/Smart-Medicine-Dispenser-Using-Arduino-Uno) | RTC-scheduled automated dispenser with proximity sensing and GSM notifications | C++, Arduino, GSM |
-| [Wildfire Detection System](https://github.com/Alpha107/Wildfire-Detection-System-Using-ESP32) | IoT smoke and flame detection with real-time GSM alerts for forest fire early warning | C++, ESP32, GSM |
-| [Obstacle Avoidance RC Car](https://github.com/Alpha107/Obstacle-Avoidance-RC-Car-Using-Arduino-Uno) | Autonomous real-time obstacle detection and navigation using ultrasonic sensors | C++, Arduino |
-| [RC Fire-Fighting Truck](https://github.com/Alpha107/RC-Fire-Fighting-Truck-Using-ESP32) | Autonomous fire detection and suppression robot with pump actuator | C++, ESP32 |
-| [Line Following Robot](https://github.com/Alpha107/Line-Following-Robot-Using-ESP32) | IR sensor-based path tracking with motor control | C++, ESP32 |
-| [Smart Parking System](https://github.com/Alpha107/Smart-Parking-System-Using-ESP32) | Sensor-based slot detection with LED and LCD real-time guidance | C++, ESP32 |
-| [Smart Irrigation System](https://github.com/Alpha107/Smart-Irrigation-System-Using-Arduino-Uno) | Soil moisture and water level automation for efficient plant watering | C++, Arduino |
+| [Self-Balancing Robot](https://github.com/Alpha107/Self-Balancing-Robot-ESP32-Firmware) | Two-wheel balancer: 200 Hz PID firmware and a MATLAB physics simulator. The web dashboard is in a private repo | C++, ESP32, MATLAB |
+| [Smart Attendance System](https://github.com/Alpha107/Smart-Attendance-System-Face-Recognition-via-ESP32-CAM) | Face-recognition attendance with anti-spoofing, a Django backend and a React dashboard | ESP32-CAM, Django, React |
+| [Smart Energy Monitor](https://github.com/Alpha107/Smart-Energy-Monitor) | Appliance-level current monitoring with cost tracking and load-cycle detection | ESP32, ACS712, Django |
+| [Battery Telemetry Monitor](https://github.com/Alpha107/ESP32-Based-Battery-Telemetry-Monitor) | Voltage and coulomb-counting battery estimate with live telemetry (selected source files) | ESP32, TypeScript |
+| [RoboCodex](https://github.com/Alpha107/Robo_Codex) | 3D robotics component encyclopedia with guided builds. [Live demo](https://www.abasheshranabhat.com.np/Robo_Codex) | React, TypeScript |
+| [Smart Medicine Dispenser](https://github.com/Alpha107/Smart-Medicine-Dispenser-Using-Arduino-Uno) | RTC-scheduled dispenser with proximity sensing and GSM notifications (write-up and demo video) | Arduino, GSM |
+| [Obstacle Avoidance RC Car](https://github.com/Alpha107/Obstacle-Avoidance-RC-Car-Using-Arduino-Uno) | Bluetooth-controlled car with ultrasonic obstacle stop | C++, Arduino |
+| [Line Following Robot](https://github.com/Alpha107/Line-Following-Robot-Using-ESP32) | IR sensor path tracking with motor control | MicroPython, ESP32 |
+
+Earlier hardware builds, documented as design write-ups: [Wildfire Detection](https://github.com/Alpha107/Wildfire-Detection-System-Using-ESP32) · [Fire-Fighting Truck](https://github.com/Alpha107/RC-Fire-Fighting-Truck-Using-ESP32) · [Smart Parking](https://github.com/Alpha107/Smart-Parking-System-Using-ESP32) · [Smart Irrigation](https://github.com/Alpha107/Smart-Irrigation-System-Using-Arduino-Uno)
 
 ---
 
@@ -129,24 +130,24 @@ Sensors & Actuators · Motor Drivers · Encoders & IMUs · GSM & RTC Modules · 
 
 | Project | Description | Stack |
 |---|---|---|
-| [Fruit Spoilage Detection](https://github.com/Alpha107/Fruit-Spoilage-Detection-System) | CNN-based visual classification of fresh vs spoiled fruit for food safety automation | Python, TensorFlow, CNN |
-| [Face Mask Detection](https://github.com/Alpha107/Face-Mask-Detection-System) | Real-time deep learning-based face mask compliance detection | Python, OpenCV, Keras |
-| [Nepali Number Plate Recognition](https://github.com/Alpha107/Nepali-Number-Plate-Recognition-System) | OCR pipeline for Nepali vehicle registration plates | Python, OpenCV, Jupyter |
-| [Emotion Analyzer](https://github.com/Alpha107/Emotion-Analyzer) | Facial emotion recognition using deep learning | Python, Deep Learning |
-| [Video-in-Video Steganography](https://github.com/Alpha107/Deep-Learning-Based-Video-in-Video-Steganography) | Deep learning-based covert data hiding within video streams | Python, DL |
-| [Audio Steganography](https://github.com/Alpha107/Audio-Steganography-using-Spread-Spectrum) | Spread spectrum technique for audio-based data embedding and extraction | Python |
+| [Breast Cancer Detection](https://github.com/Alpha107/Breast-Cancer-Detection-System-using-CNN-Logistic-Regression-and-Random-Forest-Classifier) | CNN, logistic regression and random forest on the same diagnostic task | Python, TensorFlow, scikit-learn |
+| [Fruit Spoilage Detection](https://github.com/Alpha107/Fruit-Spoilage-Detection-System) | CNN classification of fresh and spoiled fruit, with a desktop GUI | Python, TensorFlow |
+| [Face Mask Detection](https://github.com/Alpha107/Face-Mask-Detection-System) | CNN detection of face-mask use in images | Python, OpenCV, Keras |
+| [Nepali Number Plate Recognition](https://github.com/Alpha107/Nepali-Number-Plate-Recognition-System) | Character recognition for Nepali vehicle plates | Python, OpenCV |
+| [Digit Recognition](https://github.com/Alpha107/Digit-Recognition-using-CNN) | CNN on MNIST, 99.27 % test accuracy | Python, Keras |
+| [Audio Steganography (DCT)](https://github.com/Alpha107/Audio-Steganography-using-DCT) | Hiding one audio signal inside another | Python |
 
 ---
 
-### Data Intelligence Platforms
+### Web Apps & Data Platforms
 
 | Project | Description | Stack |
 |---|---|---|
-| [AgroNepal Intelligence](https://github.com/Alpha107/AgroNepal-Intelligence) | ML-powered crop recommendations and real-time climate analysis across all 77 districts of Nepal using NASA POWER API | Python, ML, GIS |
-| [Nepal News Map](https://github.com/Alpha107/Nepal-News-Map-Intelligence-Platform) | Bilingual (English & Nepali) geospatial news aggregation and visualization dashboard across all 77 districts | HTML, JS, NLP |
-| [WorldNewsViewer 3D](https://github.com/Alpha107/WorldNewsViewer-3D-Global-News-Simulator) | Interactive geopolitical intelligence platform visualizing global news on a 3D globe | CSS, JS |
-| [RoboInventory](https://github.com/Alpha107/RoboInventory) | Smart inventory and workflow management platform for robotics labs and technical workshops | JS |
-| [Recipe Generator](https://github.com/Alpha107/Recipe-Generator) | Location-based restaurant discovery app — FastAPI + Streamlit, fully open data, no API key required | Python, FastAPI |
+| [RoboInventory](https://github.com/Alpha107/RoboInventory) | Inventory, purchases and requests for a robotics lab | PHP, SQLite, JavaScript |
+| [Recipe Generator](https://github.com/Alpha107/Recipe-Generator) | Recipes scaled to your servings, with nutrition and cost | Python, Streamlit, Spoonacular API |
+| [AgroNepal Intelligence](https://github.com/Alpha107/AgroNepal-Intelligence) | Climate dashboard for Nepal's 77 districts (partial source: recommender not included) | Python, FastAPI, NASA POWER |
+| [Nepal News Map](https://github.com/Alpha107/Nepal-News-Map-Intelligence-Platform) | Bilingual district-level news map (partial source) | Python, JavaScript |
+| [PulseGrab](https://github.com/Alpha107/Pulse_Grab) | Local video and mp3 downloader with QR phone transfer (showcase repo, logic stubbed) | FastAPI, TypeScript |
 
 ---
 
