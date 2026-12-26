@@ -70,7 +70,7 @@ Before moving to the UK, I spent a year as a **Coding & Robotics Instructor**, t
 ![Simulink](https://img.shields.io/badge/Simulink-0076A8?style=flat-square&logo=mathworks&logoColor=white)
 ![Fusion 360](https://img.shields.io/badge/Fusion_360-FF6B00?style=flat-square&logo=autodesk&logoColor=white)
 
-SLAM · Path Planning · Localization · Reinforcement Learning (DQN) · Control Systems · 3D Printing
+SLAM · Path Planning · Localization · Reinforcement Learning (DQN) · Control Systems · Parametric CAD (CadQuery) · 3D Printing
 
 **AI / ML / Deep Learning**
 
@@ -123,6 +123,33 @@ Sensors & Actuators · Motor Drivers · Encoders & IMUs · GSM & RTC Modules · 
 | [Line Following Robot](https://github.com/Alpha107/Line-Following-Robot-Using-ESP32) | IR sensor path tracking with motor control | MicroPython, ESP32 |
 
 Earlier hardware builds, documented as design write-ups: [Wildfire Detection](https://github.com/Alpha107/Wildfire-Detection-System-Using-ESP32) · [Fire-Fighting Truck](https://github.com/Alpha107/RC-Fire-Fighting-Truck-Using-ESP32) · [Smart Parking](https://github.com/Alpha107/Smart-Parking-System-Using-ESP32) · [Smart Irrigation](https://github.com/Alpha107/Smart-Irrigation-System-Using-Arduino-Uno)
+
+---
+
+### CAD & Mechanical Design
+
+18 parametric, 3D-printable designs in CadQuery, each with STEP files (which open in Fusion 360), STL files and renders. Checked in software; not yet printed.
+
+| Project | Description | Level |
+|---|---|---|
+| [Planetary Gear Set](https://github.com/Alpha107/Planetary-Gear-Set-CAD) | 4:1 epicyclic gearbox with involute teeth | Easy |
+| [Iris Aperture](https://github.com/Alpha107/Iris-Aperture-CAD) | Sliding-blade iris driven by a cam ring | Easy |
+| [Geneva Drive](https://github.com/Alpha107/Geneva-Drive-CAD) | 4-slot intermittent indexing mechanism | Easy |
+| [Scotch Yoke and Cam](https://github.com/Alpha107/Scotch-Yoke-and-Cam-CAD) | Two rotary-to-linear mechanisms on one board | Easy |
+| [Fin Ray Gripper Finger](https://github.com/Alpha107/Fin-Ray-Gripper-Finger-CAD) | Compliant finger for adaptive grasping | Easy |
+| [Honeycomb Phone Stand](https://github.com/Alpha107/Honeycomb-Phone-Stand-CAD) | Phone stand with a honeycomb back panel | Easy |
+| [Phyllotaxis Planter](https://github.com/Alpha107/Phyllotaxis-Planter-CAD) | Planter and saucer with a phyllotaxis pattern | Easy |
+| [SG90 Pan-Tilt](https://github.com/Alpha107/SG90-Pan-Tilt-CAD) | Two-servo pan-tilt sensor head | Easy |
+| [Jansen Walking Leg](https://github.com/Alpha107/Jansen-Walking-Leg-CAD) | Theo Jansen crank-driven leg linkage | Medium |
+| [Tendon-Driven Finger](https://github.com/Alpha107/Tendon-Driven-Finger-CAD) | Robot finger closed by a tendon | Medium |
+| Inchworm Crawler *(coming soon)* | Servo-driven inchworm-gait robot | Medium |
+| Cycloidal Drive *(coming soon)* | 15:1 cycloidal reducer | Medium |
+| Flapping Wing *(coming soon)* | Geared flapping-wing mechanism | Medium |
+| 4-DOF Robot Arm *(coming soon)* | Desktop servo arm with inverse kinematics | Mid-complex |
+| Quadruped Leg *(coming soon)* | 3-DOF leg module with inverse kinematics | Mid-complex |
+| Snake Robot *(coming soon)* | Modular 5-joint snake with a gait generator | Mid-complex |
+| Three-Finger Hand *(coming soon)* | Underactuated hand: one servo, three tendon fingers | Mid-complex |
+| Rocker-Bogie Rover *(coming soon)* | Rover with rocker-bogie suspension | Mid-complex |
 
 ---
 
