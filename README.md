@@ -142,14 +142,14 @@ Earlier hardware builds, documented as design write-ups: [Wildfire Detection](ht
 | [SG90 Pan-Tilt](https://github.com/Alpha107/SG90-Pan-Tilt-CAD) | Two-servo pan-tilt sensor head | Easy |
 | [Jansen Walking Leg](https://github.com/Alpha107/Jansen-Walking-Leg-CAD) | Theo Jansen crank-driven leg linkage | Medium |
 | [Tendon-Driven Finger](https://github.com/Alpha107/Tendon-Driven-Finger-CAD) | Robot finger closed by a tendon | Medium |
-| Inchworm Crawler *(coming soon)* | Servo-driven inchworm-gait robot | Medium |
-| Cycloidal Drive *(coming soon)* | 15:1 cycloidal reducer | Medium |
-| Flapping Wing *(coming soon)* | Geared flapping-wing mechanism | Medium |
-| 4-DOF Robot Arm *(coming soon)* | Desktop servo arm with inverse kinematics | Mid-complex |
-| Quadruped Leg *(coming soon)* | 3-DOF leg module with inverse kinematics | Mid-complex |
-| Snake Robot *(coming soon)* | Modular 5-joint snake with a gait generator | Mid-complex |
-| Three-Finger Hand *(coming soon)* | Underactuated hand: one servo, three tendon fingers | Mid-complex |
-| Rocker-Bogie Rover *(coming soon)* | Rover with rocker-bogie suspension | Mid-complex |
+| [Inchworm Crawler](https://github.com/Alpha107/Inchworm-Crawler-Robot-CAD) | Servo-driven inchworm-gait robot | Medium |
+| [Cycloidal Drive](https://github.com/Alpha107/Cycloidal-Drive-CAD) | 15:1 cycloidal reducer | Medium |
+| [Flapping Wing](https://github.com/Alpha107/Flapping-Wing-Mechanism-CAD) | Geared flapping-wing mechanism | Medium |
+| [4-DOF Robot Arm](https://github.com/Alpha107/4-DOF-Robot-Arm-CAD) | Desktop servo arm with inverse kinematics | Mid-complex |
+| [Quadruped Leg](https://github.com/Alpha107/Quadruped-Leg-CAD) | 3-DOF leg module with inverse kinematics | Mid-complex |
+| [Snake Robot](https://github.com/Alpha107/Snake-Robot-CAD) | Modular 5-joint snake with a gait generator | Mid-complex |
+| [Three-Finger Hand](https://github.com/Alpha107/Three-Finger-Robot-Hand-CAD) | Underactuated hand: one servo, three tendon fingers | Mid-complex |
+| [Rocker-Bogie Rover](https://github.com/Alpha107/Rocker-Bogie-Rover-CAD) | Rover with rocker-bogie suspension | Mid-complex |
 
 ---
 
