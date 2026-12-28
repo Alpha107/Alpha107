@@ -128,28 +128,13 @@ Earlier hardware builds, documented as design write-ups: [Wildfire Detection](ht
 
 ### CAD & Mechanical Design
 
-18 parametric, 3D-printable designs in CadQuery, each with STEP files (which open in Fusion 360), STL files and renders. Checked in software; not yet printed.
+**[Robotics CAD Collection](https://github.com/Alpha107/Robotics-CAD-Collection)**: 18 parametric, 3D-printable designs in CadQuery, each with STEP files (which open in Fusion 360), STL files and renders. Checked in software; not yet printed.
 
-| Project | Description | Level |
-|---|---|---|
-| [Planetary Gear Set](https://github.com/Alpha107/Planetary-Gear-Set-CAD) | 4:1 epicyclic gearbox with involute teeth | Easy |
-| [Iris Aperture](https://github.com/Alpha107/Iris-Aperture-CAD) | Sliding-blade iris driven by a cam ring | Easy |
-| [Geneva Drive](https://github.com/Alpha107/Geneva-Drive-CAD) | 4-slot intermittent indexing mechanism | Easy |
-| [Scotch Yoke and Cam](https://github.com/Alpha107/Scotch-Yoke-and-Cam-CAD) | Two rotary-to-linear mechanisms on one board | Easy |
-| [Fin Ray Gripper Finger](https://github.com/Alpha107/Fin-Ray-Gripper-Finger-CAD) | Compliant finger for adaptive grasping | Easy |
-| [Honeycomb Phone Stand](https://github.com/Alpha107/Honeycomb-Phone-Stand-CAD) | Phone stand with a honeycomb back panel | Easy |
-| [Phyllotaxis Planter](https://github.com/Alpha107/Phyllotaxis-Planter-CAD) | Planter and saucer with a phyllotaxis pattern | Easy |
-| [SG90 Pan-Tilt](https://github.com/Alpha107/SG90-Pan-Tilt-CAD) | Two-servo pan-tilt sensor head | Easy |
-| [Jansen Walking Leg](https://github.com/Alpha107/Jansen-Walking-Leg-CAD) | Theo Jansen crank-driven leg linkage | Medium |
-| [Tendon-Driven Finger](https://github.com/Alpha107/Tendon-Driven-Finger-CAD) | Robot finger closed by a tendon | Medium |
-| [Inchworm Crawler](https://github.com/Alpha107/Inchworm-Crawler-Robot-CAD) | Servo-driven inchworm-gait robot | Medium |
-| [Cycloidal Drive](https://github.com/Alpha107/Cycloidal-Drive-CAD) | 15:1 cycloidal reducer | Medium |
-| [Flapping Wing](https://github.com/Alpha107/Flapping-Wing-Mechanism-CAD) | Geared flapping-wing mechanism | Medium |
-| [4-DOF Robot Arm](https://github.com/Alpha107/4-DOF-Robot-Arm-CAD) | Desktop servo arm with inverse kinematics | Mid-complex |
-| [Quadruped Leg](https://github.com/Alpha107/Quadruped-Leg-CAD) | 3-DOF leg module with inverse kinematics | Mid-complex |
-| [Snake Robot](https://github.com/Alpha107/Snake-Robot-CAD) | Modular 5-joint snake with a gait generator | Mid-complex |
-| [Three-Finger Hand](https://github.com/Alpha107/Three-Finger-Robot-Hand-CAD) | Underactuated hand: one servo, three tendon fingers | Mid-complex |
-| [Rocker-Bogie Rover](https://github.com/Alpha107/Rocker-Bogie-Rover-CAD) | Rover with rocker-bogie suspension | Mid-complex |
+| Level | Projects |
+|---|---|
+| [Easy](https://github.com/Alpha107/Robotics-CAD-Collection#easy) | Planetary gears, iris aperture, Geneva drive, phone stand and more |
+| [Medium](https://github.com/Alpha107/Robotics-CAD-Collection#medium) | Jansen walking leg, tendon finger, inchworm crawler, cycloidal drive, flapping wing |
+| [Mid-complex](https://github.com/Alpha107/Robotics-CAD-Collection#mid-complex) | 4-DOF arm, quadruped leg, snake robot, three-finger hand, rocker-bogie rover |
 
 ---
 
